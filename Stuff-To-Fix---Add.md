@@ -1,4 +1,4 @@
-## Record mode
+## Record Mode
 Possibly unstable due to other project changes. Things to keep in mind for this are:
 - It requires a player copy object called oRecordPlayer. It probably isn't necessary to have this, but idk.
 
@@ -10,7 +10,7 @@ Possibly unstable due to other project changes. Things to keep in mind for this 
 
 
 
-## TAS mode
+## TAS Mode
 Currently very broken, and has lots of preexisting issues that have been mentioned. Some of the issues I've been told to look into include:
 - The 1 frame delay when reloading a save state, or advancing 1 frame.
 
@@ -18,7 +18,7 @@ Currently very broken, and has lots of preexisting issues that have been mention
 
 - Hotkeys randomly not working until closing and re-opening the program.
 
-Other things I've considered include:
+Other things I've considered including:
 - Making the hotkeys not really weird and hard to use (Having different keys for inputs is weird, and should just be the original input keys but with modified behavior.
 
 - Completely changing how the save and load states work (Instead of working like regular states, they should determine what state you will load when pressing R, so that TASing / practicing FBF isn't painful. Also it may be preferable to actively choose whether you can restart paused or not).
@@ -32,7 +32,7 @@ Other things I've considered include:
 
 
 ## Sidebar Palette
-- Organize "grouped" objects under their own relevant tags, so objects are much easier to find / less cluttered on screen. (This should be different from how the "default" Hybrid view looks, assuming that Hybrid is exactly what the original jtool setup looked like.
+- Organize "grouped" objects under their own relevant tags, so objects are much easier to find / less cluttered on screen. (This should be different from how the "default" Hybrid view looks, assuming that Hybrid is exactly what the original jtool setup looked like).
 
 - Allow number hotkeys to be assigned to specific objects of your choosing, just like as in Maker. 
 
@@ -41,11 +41,17 @@ Other things I've considered include:
 
 
 ## Sidebar Analysis
-- Create a realtime input tracker to show a timeline of the last several sets of inputs.
-
+- * Create a real-time input tracker to show a timeline of the last several sets of inputs. Should contain things such as jump number, number of frames in the jump, starting/stopping position (including v-align).
+ 
 - Retain the last player information even once the player dies.
 
 - Display frame count / total frames for recordings when necessary (Should probably replace the deaths / FPS boxes while active / Player Recording feature is toggled on.
+
+- Bhopping frame counter is inaccurate. It can say you got a bhop when you were 1f off, or that you were 1f off of a bhop when you got one.
+
+- Show last v-align when you successfully did a bhop.
+
+- Show current PTJ status (whether onPlatform is true or not, and how close you are to jumping off the air with it)
 
 
 
