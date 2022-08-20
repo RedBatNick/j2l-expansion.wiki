@@ -63,6 +63,10 @@ Grid and Speed combo boxes aren't clickable. The palette displayed here should b
 
 - Allow number hotkeys to be assigned to select specific objects of your choosing, just like as in Maker. 
 
+- Pressing Tab should allow relevant objects to be set to "Mini" versions, and vice versa (This is a ctool feature I want to retain specifically for the purposes of being able to export/import cmaps with the correct objects).
+
+- When clicking on an object to select it, the label showing the object name should NOT be covered by the fade drawn on top of the object.
+
 - * Simple custom object support perhaps?
 
 
