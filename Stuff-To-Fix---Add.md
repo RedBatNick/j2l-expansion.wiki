@@ -31,17 +31,48 @@ Other things I've considered including:
 
 
 
-## Sidebar Palette
-- Organize "grouped" objects under their own relevant tags, so objects are much easier to find / less cluttered on screen. (This should be different from how the "default" Hybrid view looks, assuming that Hybrid is exactly what the original jtool setup looked like).
+## Dropdown Menu
+- Possibly more optimized way of creating the options for each dropdown menu. Also preferably the ability to make dropdowns scrollable, in case there ever happens to be enough buttons in each one to need more space.
 
-- Allow number hotkeys to be assigned to specific objects of your choosing, just like as in Maker. 
+- Borders options could use some work. Solid border should update according to current screenwrap option. BBox option keeps crashing for no fucking reason. 
+
+- A dropdown panel to expand on shifting objects. This panel should allow for Farlands experimentation (positional value >= 2^23). The rendering in Farlands is very unstable due to FPI, so it might also be worth adding an option to have a "simulated" view of what the given Farlands should look like if they were rendered normally.
+
+- A dropdown to support Rebindable controls. The first point should be addressed before this for the most effectiveness.
+
+
+
+## Skinning
+- Objects which have independent animation setups (saves, shoot refreshers, etc.) are effected by the default speed map variable, which causes some issues with functionality. Shoot Refreshers will automatically reset, which results in them being infinitely reusable. Saves will automatically reset to their default state, which looks weird. The list of things like this may extend further in the future.
+
+- Potential Skin database with a new menu for loading skins by name? (Very poggers)
+
+- * A feature to allow you to feed an image to jtool which allows you to generate a skin based on the relevant shapes / objects it sees (I doubt this is possible, but it'd be very based if it was. It might be something to leave for the future since I bet it'd be a lot of work).
+
+
+
+## Sidebar Hybrid
+Grid and Speed combo boxes aren't clickable. The palette displayed here should be very similar to the original jtool palette, so that the new Sidebar pages can take center stage for "new discovery".
+
+
+
+## Sidebar Palette
+- Grid snap option should have the menu it does in Hybrid. It should open upwards in Palette instead of downwards like in Hybrid.
+
+- Organize "grouped" objects under their own relevant tags, so objects are much easier to find / less cluttered on screen.
+
+- Allow number hotkeys to be assigned to select specific objects of your choosing, just like as in Maker. 
 
 - * Simple custom object support perhaps?
 
 
 
 ## Sidebar Analysis
-- * Create a real-time input tracker to show a timeline of the last several sets of inputs. Should contain things such as jump number, number of frames in the jump, starting/stopping position (including v-align).
+- Room Speed option should be actually usable (next to FPS preferably).
+
+- Player angle should be shown.
+
+- * Create a real-time input tracker to show a timeline of the last several sets of inputs. Should contain things such as jump number, number of frames in the jump, starting/stopping position (including v-align, and also angle if the relevant gimmicks are used).
  
 - Retain the last player information even once the player dies.
 
@@ -67,17 +98,15 @@ Currently, the only real way to give an object any extra elements is through use
 - * Make triggers functional on an actual engine level (Basically like what my engine has to offer with Free/Key/Event triggers), and make the contents savable.
 
 
-## Skinning
-- Objects which have independent animation setups (saves, shoot refreshers, etc.) are effected by the default speed map variable, which causes some issues with functionality. Shoot Refreshers will automatically reset, which results in them being infinitely reusable. Saves will automatically reset to their default state, which looks weird. The list of things like this may extend further in the future.
-
-- Potential Skin database with a new menu for loading skins by name? (Very poggers)
-
-- * A feature to allow you to feed an image to jtool which allows you to generate a skin based on the relevant shapes / objects it sees (I doubt this is possible, but it'd be very based if it was. It might be something to leave for the future since I bet it'd be a lot of work).
-
-
 
 ## Other Stuff
-- If the cursor is outside the window region, there will be no selected object.
+- There appears to be an issue where you cannot save/load maps directly to/from the root folder and subfolders for jtool 2.0.0. Numerous people have come forward and reported odd map behavior from this. Saving/loading to/from anywhere outside the jtool 2.0.0 folder works as it should.
+
+- There are some performance issues. I believe the palette causes the game to lag a bit when doing almost any actions. Skins take some time to load, although I'm unsure if this is normal or not (It's probably normal).
+
+- If the cursor is outside the window region, there should be no selected object.
+
+- If the instructions menu is open, advancing to the next page should not place an object on the screen.
 
 - A button to allow you to "latch" the jtool window onto the latest currently running gamemaker instance and change the window transparency. and / or alternatively, the option to feed an overlay image into jtool. These would make building a screen on the fly way easier.
 
