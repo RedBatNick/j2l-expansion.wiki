@@ -106,6 +106,8 @@ Currently, the only real way to give an object any extra elements is through use
 
 - Potentially make the coding better, since the current process is very hard and largely undocumented.
 
+- Many objects could potentially have unique attribute options, although I don't know how far we should take that.
+
 - * Make triggers functional on an actual engine level (Basically like what my engine has to offer with Free/Key/Event triggers), and make the contents savable.
 
 
@@ -120,7 +122,7 @@ Currently, the only real way to give an object any extra elements is through use
 
 
 ## Other Stuff
-- There are some performance issues. I believe the palette causes the game to lag a bit when doing almost any actions. Skins take some time to load, although I'm unsure if this is normal or not (It's probably normal).
+- There are some performance issues. I believe the palette causes the game to lag a bit when doing most actions. Skins take some time to load, although I'm unsure if this is normal or not (It's probably normal).
 
 - If the cursor is outside the window region, there should be no selected object.
 
