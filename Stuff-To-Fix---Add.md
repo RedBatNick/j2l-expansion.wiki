@@ -11,7 +11,7 @@ Possibly unstable due to other project changes. Things to keep in mind for this 
 
 
 ## TAS Mode
-Currently very broken, and has lots of preexisting issues that have been mentioned. Some of the issues I've been told to look into include:
+Currently very broken, and has lots of pre-existing issues that have been mentioned. Some of the issues I've been told to look into include:
 - The 1 frame delay when reloading a save state, or advancing 1 frame.
 
 - Crashing with a frame perfect F1 press due to a missing "pausedSprite" variable.
