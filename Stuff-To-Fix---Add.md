@@ -90,6 +90,13 @@ Grid and Speed combo boxes aren't clickable. The palette displayed here should b
 
 
 
+## Sideways Gravity
+I desperately want to add support for this, however if I were to do so, I would like it to be done in a far more efficient way. tl;dr the "conventional way" of doing this is to have a 2nd global variable that controls what global.grav does. If it's false, you use vspeed calculations, otherwise you use hspeed calculations. There's a lot more nuance to it than that, but it's very in-depth to explain here. I suggest looking in my engine for an example of what the method I'm talking about looks like. 
+
+I would want to instead use substitute x/y/hspeed/vspeed variables. A system like this was being made for Studio Fusion engine (you can find info about this in IWC threads in #gamemaking), however it never got finished and might not ever. It might be worth looking into that and scoping out the system that was used there. I also have that project file if you'd like me to direct you to it.
+
+
+
 ## Object Attributes / Triggers
 Currently, the only real way to give an object any extra elements is through user code. The code is not good. 
 
@@ -115,3 +122,5 @@ Currently, the only real way to give an object any extra elements is through use
 - A button to allow you to "latch" the jtool window onto the latest currently running gamemaker instance and change the window transparency. and / or alternatively, the option to feed an overlay image into jtool. These would make building a screen on the fly way easier.
 
 - Multiplayer feature where people can collaborate on or play a map together. Starz0r already was working on something like this, but I'm unsure what his system would look like.
+
+- * Automatic real-time updates for anytime something gets pushed to the repo and is considered "stable", so people using the tool can get immediate access to new features (I'd make this an additional option for Updates in the System dropdown menu. It might also be good if, in the case that a bad update is pushed, there is a backup rollback in place to fix any issues that might be caused).
