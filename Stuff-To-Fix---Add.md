@@ -52,7 +52,7 @@ Other things I've considered including:
 
 
 ## Sidebar Hybrid
-Grid and Speed combo boxes aren't clickable. The palette displayed here should be very similar to the original jtool palette, so that the new Sidebar pages can take center stage for "new discovery".
+Grid and Speed combo boxes aren't clickable. The palette displayed here should be very similar to the original jtool palette, so that the new Sidebar pages can take center stage to showcase the new setup in Palette/Analysis views.
 
 
 
