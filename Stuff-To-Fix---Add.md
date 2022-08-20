@@ -91,7 +91,7 @@ Grid and Speed combo boxes aren't clickable. The palette displayed here should b
 
 
 ## Sideways Gravity
-I desperately want to add support for this, however if I were to do so, I would like it to be done in a far more efficient way. tl;dr the "conventional way" of doing this is to have a 2nd global variable that controls what global.grav does. If it's false, you use vspeed calculations, otherwise you use hspeed calculations. There's a lot more nuance to it than that, but it's very in-depth to explain here. I suggest looking in my engine for an example of what the method I'm talking about looks like. 
+I desperately want to add support for this, however if I were to do so, I would like it to be done in a far more efficient way. tl;dr the "conventional way" of doing this is to have a 2nd global variable that controls what global.grav does. If it's false, you use vspeed calculations, otherwise you use hspeed calculations. There's a lot more nuance to it than that, but it's very in-depth to explain here. I suggest looking in my engine for more information on what the method I'm talking about looks like. 
 
 I would want to instead use substitute x/y/hspeed/vspeed variables. A system like this was being made for Studio Fusion engine (you can find info about this in IWC threads in #gamemaking), however it never got finished and might not ever. It might be worth looking into that and scoping out the system that was used there. I also have that project file if you'd like me to direct you to it.
 
