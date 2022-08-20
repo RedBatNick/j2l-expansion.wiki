@@ -113,6 +113,8 @@ Currently, the only real way to give an object any extra elements is through use
 ## Other Stuff
 - There appears to be an issue where you cannot save/load maps directly to/from the root folder and subfolders for jtool 2.0.0. Numerous people have come forward and reported odd map behavior from this. Saving/loading to/from anywhere outside the jtool 2.0.0 folder works as it should.
 
+Saving/Loading should do checks to make sure variables exist in the map so that it won't crash the game.
+
 - There are some performance issues. I believe the palette causes the game to lag a bit when doing almost any actions. Skins take some time to load, although I'm unsure if this is normal or not (It's probably normal).
 
 - If the cursor is outside the window region, there should be no selected object.
