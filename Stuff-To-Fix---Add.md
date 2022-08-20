@@ -133,3 +133,6 @@ Currently, the only real way to give an object any extra elements is through use
 - Multiplayer feature where people can collaborate on or play a map together. Starz0r already was working on something like this, but I'm unsure what his system would look like.
 
 - * Automatic real-time updates for "stable" version, so people using the tool can get immediate access to new features (I'd make this an additional option for Updates in the System dropdown menu. It might also be good if, in the case that an accidental bad update is pushed, there is a backup rollback in place to fix any issues that might be caused).
+
+
+
