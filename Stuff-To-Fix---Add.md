@@ -124,6 +124,9 @@ Currently, the only real way to give an object any extra elements is through use
 ## Other Stuff
 - There are some performance issues. I believe the palette causes the game to lag a bit when doing most actions. Skins take some time to load, although I'm unsure if this is normal or not (It's probably normal).
 
+- Lots of situations where groups of similar objects are called independently (water, player objects, etc.). Potentially some way to optimize them so 
+that a group can be called as one variable.
+
 - If the cursor is outside the window region, there should be no selected object.
 
 - If the instructions menu is open, advancing to the next page should not place an object on the screen.
