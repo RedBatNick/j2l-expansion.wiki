@@ -36,6 +36,8 @@ Other things I've considered including:
 
 - Borders options could use some work. Solid border should update according to current screenwrap option. BBox option keeps crashing for no fucking reason. 
 
+- Advancement of the Depth order menu. Preferably, almost every type of object should be modifiable.
+
 - A dropdown panel to expand on shifting objects. This panel should allow for Farlands experimentation (positional value >= 2^23). The rendering in Farlands is very unstable due to FPI, so it might also be worth adding an option to have a "simulated" view of what the given Farlands should look like if they were rendered normally.
 
 - A dropdown to support Rebindable controls. The first point should be addressed before this for the most effectiveness.
