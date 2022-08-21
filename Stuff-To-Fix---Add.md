@@ -45,6 +45,8 @@ Other things I've considered including:
 ## Skinning
 - Objects which have independent animation setups (saves, shoot refreshers, etc.) are effected by the default speed map variable, which causes some issues with functionality. Shoot Refreshers will automatically reset, which results in them being infinitely reusable. Saves will automatically reset to their default state, which looks weird. The list of things like this may extend further in the future.
 
+- Maybe make save sprites independent, so it's possible to set a unique animation speed for the save objects.
+
 - Potential Skin database with a new menu for loading skins by name? (Very poggers)
 
 - * A feature to allow you to feed an image to jtool which allows you to generate a skin based on the relevant shapes / objects it sees (I doubt this is possible, but it'd be very based if it was. It might be something to leave for the future since I bet it'd be a lot of work).
